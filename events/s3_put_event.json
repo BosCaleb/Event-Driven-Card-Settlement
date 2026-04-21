@@ -1,0 +1,22 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "eu-west-1",
+      "eventTime": "2026-04-21T09:00:05.123Z",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "fintech-processor-landing"
+        },
+        "object": {
+          "key": "settlements/2026/04/21/settlement_batch_2026-04-21T09-00-00Z.csv",
+          "eTag": "sample-etag-001",
+          "size": 458
+        }
+      }
+    }
+  ]
+}
+

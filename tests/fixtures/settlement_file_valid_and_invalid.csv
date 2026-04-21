@@ -1,0 +1,4 @@
+source_record_id,merchant_id,transaction_timestamp,transaction_type,gross_amount,fee_amount,net_amount,currency,card_scheme,settlement_status,account_number_masked,processor_reference
+SETTLE-1001,MER-001,2026-04-21T08:58:00Z,card_payment,1200.00,18.00,1182.00,ZAR,VISA,settled,****9910,PROC-90811
+SETTLE-1002,MER-008,2026-04-21T08:59:10Z,card_payment,560.45,8.41,999.00,ZAR,MASTERCARD,settled,****5541,PROC-90812
+
